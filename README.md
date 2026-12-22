@@ -1,3 +1,8 @@
+<!-- funnel-cta-2026-12-18 -->
+> **Free sample, no checkout:** [ukraine-companies-procurement-free-sample.zip](https://temanashi.pages.dev/en/data/ukraine-companies-procurement/download/ukraine-companies-procurement-free-sample.zip) — 69 contracts + 69 companies, full schema.
+> **Full dataset: $79 one-time** (no subscription) — [get it on Gumroad](https://temanashi.gumroad.com/l/dcatq?utm_source=github&utm_medium=sample&utm_campaign=ukraine-companies-procurement). 17,556 contracts of UAH 5M+ joined to 7,692 companies and 2,094 branches (82.66% of contract value).
+> **Refund:** full refund if the delivered files do not match the facts on the product page.
+
 # Ukraine Companies with Public Procurement Activity — Free Sample
 
 English sample of a joined dataset: Ukraine's EDR company registry × Prozorro public procurement contracts.
